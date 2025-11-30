@@ -21,6 +21,10 @@ module.exports = {
     domain: process.env.MAILGUN_DOMAIN,
     sender: process.env.MAILGUN_EMAIL_SENDER
   },
+  resend: {
+    key: process.env.RESEND_API_KEY,
+    sender: process.env.RESEND_EMAIL_SENDER
+  },
   google: {
     clientID: process.env.GOOGLE_CLIENT_ID,
     clientSecret: process.env.GOOGLE_CLIENT_SECRET,
